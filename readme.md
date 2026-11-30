@@ -1,6 +1,6 @@
 # Nepal Earthquake Building Damage Prediction
 
-# Data set Link
+## Data set Link
 https://drive.google.com/drive/folders/1z3RKx6EortuI_5RRgloNUjLvnUsBWFlf?usp=sharing
 
 Predicts whether a building was severely damaged (Grade 4-5) in the 2015 Nepal earthquake
